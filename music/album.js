@@ -1,7 +1,4 @@
 //==================================================================================
-function strToInt(s)  {var num= parseInt(s);  return (num+''=='NaN')? 0:num;}
-function strToFloat(s){var num= parseFloat(s);return (num+''=='NaN')? 0:num;}
-
 function $(el) {
 	var items= document.querySelectorAll(el); 
 	var len= items.length;
